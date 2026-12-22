@@ -51,7 +51,7 @@ quantity = st.number_input(
 )
 
 #คำนวณราคา
-price = prices[shoe]
+price = price[shoe]
 total = price * quantity
 
 st.write("ราคาต่อคู่: ",price,"บาท")
