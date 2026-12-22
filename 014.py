@@ -52,7 +52,7 @@ quantity = st.number_input(
 
 #คำนวณราคา
 price = prices
-total = price * quantity
+total = prices * quantity
 
 st.write("ราคาต่อคู่: ",price,"บาท")
 st.write("จำนวน: ",quantity,"คู่")
