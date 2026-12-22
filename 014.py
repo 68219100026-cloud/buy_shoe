@@ -51,8 +51,8 @@ quantity = st.number_input(
 )
 
 #คำนวณราคา
-price = prices
-total = prices * quantity
+price = prices[ticket]
+total = price * quantity
 
 st.write("ราคาต่อคู่: ",price,"บาท")
 st.write("จำนวน: ",quantity,"คู่")
